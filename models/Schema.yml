@@ -1,0 +1,11 @@
+version: 2
+
+sources:
+  - name: sg_btc
+    tables:
+      - name: sg_btc
+        columns:
+          - name: HASH_KEY
+            tests:
+              - unique
+              - not_null
